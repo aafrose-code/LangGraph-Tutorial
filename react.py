@@ -9,6 +9,7 @@ load_dotenv()
 
 @tool
 def triple(num:float) -> float:
+    """Multiply a number by 3."""
     return (float(num)) * 3
 
 tools = [TavilySearch(max_results = 1), triple]
